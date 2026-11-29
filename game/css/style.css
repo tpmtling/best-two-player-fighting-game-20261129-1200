@@ -1,0 +1,33 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0b1030;
+  color: #fff;
+  font-family: sans-serif;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 10px;
+}
+
+canvas {
+  width: min(1280px, 96vw);
+  height: auto;
+  display: block;
+  background: #0b1030;
+  border: 2px solid #57244a;
+  border-radius: 8px;
+  box-shadow: 0 0 40px rgba(255, 90, 42, 0.25);
+}
+
+.hint {
+  margin: 0;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+  text-align: center;
+}
